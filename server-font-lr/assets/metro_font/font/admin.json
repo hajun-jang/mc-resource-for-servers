@@ -2,11 +2,38 @@
   "providers": [
     {
       "type": "bitmap",
-      "file": "metro_font:font/admin.png",
+      "file": "metro_font:font/permission/admin.png",
       "height": 9,
       "ascent": 8,
       "chars": [
         "\uE000"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "metro_font:font/permission/owner.png",
+      "height": 9,
+      "ascent": 8,
+      "chars": [
+        "\uE001"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "metro_font:font/permission/srmetro.png",
+      "height": 9,
+      "ascent": 8,
+      "chars": [
+        "\uE002"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "metro_font:font/permission/minecourt.png",
+      "height": 9,
+      "ascent": 8,
+      "chars": [
+        "\uE003"
       ]
     }
   ]
