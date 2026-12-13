@@ -1,0 +1,11 @@
+{
+    "providers": [
+        {
+            "type": "space",
+            "advances": {
+                "": -1,
+                "": -81
+            }
+        }
+    ]
+}
