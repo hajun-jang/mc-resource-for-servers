@@ -1,0 +1,28 @@
+{
+  "providers": [
+    {
+      "type": "ttf",
+      "file": "metro_font:elevator.ttf",
+      "size": 11,
+      "oversample": 21.4,
+      "skip": [
+        "#", "<", "=", ">", "[", "]"
+      ]
+    },
+    {
+      "type": "ttf",
+      "file": "metro_font:elevator.ttf",
+      "size": 11,
+      "oversample": 20.1,
+      "skip": [
+        "#"
+      ]
+    },
+    {
+      "type": "ttf",
+      "file": "metro_font:elevator.ttf",
+      "size": 11,
+      "oversample": 13.4
+    }
+  ]
+}

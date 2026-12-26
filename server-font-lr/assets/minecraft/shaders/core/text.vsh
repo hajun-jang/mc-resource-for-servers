@@ -43,7 +43,8 @@ bool validateProperty2(vec4 data) {
 }
 
 bool decodeProperties0(in ivec2 coord, out ivec2 dim, out int frame_dim,
-                       out int nframes, out float time) {
+                       out int nframes, out float time, out float y_lift) {
+    y_lift = 0.0;
     vec4 magic = texelFetch(Sampler0, coord, 0);
     if (ivec4(round(magic * 255.0)) != ivec4(149, 213, 75, 1)) {
         return false;
@@ -70,16 +71,24 @@ bool decodeProperties0(in ivec2 coord, out ivec2 dim, out int frame_dim,
     }
 
     time = packed_time.x * 255.0 + packed_time.y;
+
+    if (dim.x >= 6) {
+        vec4 lift_data = texelFetch(Sampler0, coord + ivec2(4, 0), 0);
+        if (validateProperty2(lift_data)) {
+            ivec2 lift_bytes = ivec2(round(lift_data.xy * 255.0));
+            y_lift = float(lift_bytes.x + lift_bytes.y * 256);
+        }
+    }
     return true;
 }
 
 bool decodeProperties(in vec2 uv, out ivec2 dim, out int frame_dim, out int nframes,
-                      out float time, out ivec2 size, out vec2 origin) {
+                      out float time, out float y_lift, out ivec2 size, out vec2 origin) {
     vec2 texSize = vec2(textureSize(Sampler0, 0));
     size = ivec2(texSize);
 
     ivec2 coord = ivec2(uv * texSize);
-    if (decodeProperties0(coord, dim, frame_dim, nframes, time)) {
+    if (decodeProperties0(coord, dim, frame_dim, nframes, time, y_lift)) {
         origin = uv;
         return true;
     }
@@ -92,12 +101,13 @@ bool decodeProperties(in vec2 uv, out ivec2 dim, out int frame_dim, out int nfra
     ivec2 pointing = coord - ivec2(round(uv_offset.xy * 255.0));
     origin = vec2(pointing) / texSize;
 
-    return decodeProperties0(pointing, dim, frame_dim, nframes, time);
+    return decodeProperties0(pointing, dim, frame_dim, nframes, time, y_lift);
 }
 #endif
 
 void main() {
-    gl_Position = ProjMat * ModelViewMat * vec4(Position, 1.0);
+    vec3 pos = Position;
+    float y_lift = 0.0;
 
 #ifndef IS_GRAYSCALE
     isAnimated = 0.0;
@@ -109,7 +119,7 @@ void main() {
     float loop_time;
     ivec2 size;
     vec2 origin;
-    if (decodeProperties(UV0, dim, frame_dim, nframes, loop_time, size, origin)) {
+    if (decodeProperties(UV0, dim, frame_dim, nframes, loop_time, y_lift, size, origin)) {
         isAnimated = 1.0;
         float time = fract(GameTime * 1200.0 / loop_time);
         int frame = int(time * float(nframes));
@@ -122,9 +132,18 @@ void main() {
     texCoord1 = uv;
 #endif
 
+#ifdef IS_GUI
+    pos.y -= y_lift;
+    gl_Position = ProjMat * ModelViewMat * vec4(pos, 1.0);
+#else
+    vec4 viewPos = ModelViewMat * vec4(pos, 1.0);
+    viewPos.y += y_lift * 0.025;
+    gl_Position = ProjMat * viewPos;
+#endif
+
 #if !defined(IS_GUI) && !defined(IS_SEE_THROUGH)
-    sphericalVertexDistance = fog_spherical_distance(Position);
-    cylindricalVertexDistance = fog_cylindrical_distance(Position);
+    sphericalVertexDistance = fog_spherical_distance(pos);
+    cylindricalVertexDistance = fog_cylindrical_distance(pos);
     vertexColor = Color * sample_lightmap(Sampler2, UV2);
 #else
     vertexColor = Color;
