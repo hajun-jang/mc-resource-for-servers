@@ -12,13 +12,13 @@
       "size": 11,
       "oversample": 28,
       "skip": [
-        ".",
-        "\u00a6",
-        "\u00a7",
-        "\u00a8",
-        "\u00a9",
-        "\u00aa",
-        "\u00ab"
+        "\ue102",
+        "\ue1b3",
+        "\ue1b4",
+        "\ue1b5",
+        "\ue1b6",
+        "\ue1b7",
+        "\ue1b8"
       ]
     },
     {
@@ -27,7 +27,7 @@
       "size": 11,
       "oversample": 25,
       "skip": [
-        "."
+        "\ue102"
       ]
     },
     {
@@ -35,6 +35,16 @@
       "file": "metro_font:elevator.ttf",
       "size": 11,
       "oversample": 21
+    },
+    {
+      "type": "ttf",
+      "file": "metro_font:elevator_en.ttf",
+      "size": 7.0,
+      "oversample": 34,
+      "shift": [
+        0.0,
+        -2.0
+      ]
     },
     {
       "type": "bitmap",
