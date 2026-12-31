@@ -1,6 +1,12 @@
 {
   "providers": [
     {
+      "type": "space",
+      "advances": {
+        " ": 4
+      }
+    },
+    {
       "type": "ttf",
       "file": "metro_font:elevator.ttf",
       "size": 11,
@@ -42,8 +48,8 @@
     {
       "type": "bitmap",
       "file": "metro_font:font/elevator/arrow_up.png",
-      "height": 11,
-      "ascent": 10,
+      "height": 10,
+      "ascent": 9,
       "chars": [
         "\ue001"
       ]
@@ -51,8 +57,8 @@
     {
       "type": "bitmap",
       "file": "metro_font:font/elevator/arrow_down.png",
-      "height": 11,
-      "ascent": 10,
+      "height": 10,
+      "ascent": 9,
       "chars": [
         "\ue002"
       ]
@@ -60,8 +66,8 @@
     {
       "type": "bitmap",
       "file": "metro_font:font/elevator/up_0_1.png",
-      "height": 11,
-      "ascent": 10,
+      "height": 10,
+      "ascent": 9,
       "chars": [
         "\ue010"
       ]
@@ -69,8 +75,8 @@
     {
       "type": "bitmap",
       "file": "metro_font:font/elevator/up_1_2.png",
-      "height": 11,
-      "ascent": 10,
+      "height": 10,
+      "ascent": 9,
       "chars": [
         "\ue011"
       ]
@@ -78,8 +84,8 @@
     {
       "type": "bitmap",
       "file": "metro_font:font/elevator/up_2_3.png",
-      "height": 11,
-      "ascent": 10,
+      "height": 10,
+      "ascent": 9,
       "chars": [
         "\ue012"
       ]
@@ -87,8 +93,8 @@
     {
       "type": "bitmap",
       "file": "metro_font:font/elevator/up_3_4.png",
-      "height": 11,
-      "ascent": 10,
+      "height": 10,
+      "ascent": 9,
       "chars": [
         "\ue013"
       ]
@@ -96,8 +102,8 @@
     {
       "type": "bitmap",
       "file": "metro_font:font/elevator/up_4_5.png",
-      "height": 11,
-      "ascent": 10,
+      "height": 10,
+      "ascent": 9,
       "chars": [
         "\ue014"
       ]
@@ -105,8 +111,8 @@
     {
       "type": "bitmap",
       "file": "metro_font:font/elevator/up_5_6.png",
-      "height": 11,
-      "ascent": 10,
+      "height": 10,
+      "ascent": 9,
       "chars": [
         "\ue015"
       ]
@@ -114,8 +120,8 @@
     {
       "type": "bitmap",
       "file": "metro_font:font/elevator/up_6_7.png",
-      "height": 11,
-      "ascent": 10,
+      "height": 10,
+      "ascent": 9,
       "chars": [
         "\ue016"
       ]
@@ -123,8 +129,8 @@
     {
       "type": "bitmap",
       "file": "metro_font:font/elevator/up_7_8.png",
-      "height": 11,
-      "ascent": 10,
+      "height": 10,
+      "ascent": 9,
       "chars": [
         "\ue017"
       ]
@@ -132,8 +138,8 @@
     {
       "type": "bitmap",
       "file": "metro_font:font/elevator/up_8_9.png",
-      "height": 11,
-      "ascent": 10,
+      "height": 10,
+      "ascent": 9,
       "chars": [
         "\ue018"
       ]
@@ -141,8 +147,8 @@
     {
       "type": "bitmap",
       "file": "metro_font:font/elevator/up_9_0.png",
-      "height": 11,
-      "ascent": 10,
+      "height": 10,
+      "ascent": 9,
       "chars": [
         "\ue019"
       ]
@@ -150,8 +156,8 @@
     {
       "type": "bitmap",
       "file": "metro_font:font/elevator/up_9_10.png",
-      "height": 11,
-      "ascent": 10,
+      "height": 10,
+      "ascent": 9,
       "chars": [
         "\ue01a"
       ]
@@ -159,8 +165,8 @@
     {
       "type": "bitmap",
       "file": "metro_font:font/elevator/up_1_1.png",
-      "height": 11,
-      "ascent": 10,
+      "height": 10,
+      "ascent": 9,
       "chars": [
         "\ue01b"
       ]
@@ -168,8 +174,8 @@
     {
       "type": "bitmap",
       "file": "metro_font:font/elevator/down_1_0.png",
-      "height": 11,
-      "ascent": 10,
+      "height": 10,
+      "ascent": 9,
       "chars": [
         "\ue020"
       ]
@@ -177,8 +183,8 @@
     {
       "type": "bitmap",
       "file": "metro_font:font/elevator/down_2_1.png",
-      "height": 11,
-      "ascent": 10,
+      "height": 10,
+      "ascent": 9,
       "chars": [
         "\ue021"
       ]
@@ -186,8 +192,8 @@
     {
       "type": "bitmap",
       "file": "metro_font:font/elevator/down_3_2.png",
-      "height": 11,
-      "ascent": 10,
+      "height": 10,
+      "ascent": 9,
       "chars": [
         "\ue022"
       ]
@@ -195,8 +201,8 @@
     {
       "type": "bitmap",
       "file": "metro_font:font/elevator/down_4_3.png",
-      "height": 11,
-      "ascent": 10,
+      "height": 10,
+      "ascent": 9,
       "chars": [
         "\ue023"
       ]
@@ -204,8 +210,8 @@
     {
       "type": "bitmap",
       "file": "metro_font:font/elevator/down_5_4.png",
-      "height": 11,
-      "ascent": 10,
+      "height": 10,
+      "ascent": 9,
       "chars": [
         "\ue024"
       ]
@@ -213,8 +219,8 @@
     {
       "type": "bitmap",
       "file": "metro_font:font/elevator/down_6_5.png",
-      "height": 11,
-      "ascent": 10,
+      "height": 10,
+      "ascent": 9,
       "chars": [
         "\ue025"
       ]
@@ -222,8 +228,8 @@
     {
       "type": "bitmap",
       "file": "metro_font:font/elevator/down_7_6.png",
-      "height": 11,
-      "ascent": 10,
+      "height": 10,
+      "ascent": 9,
       "chars": [
         "\ue026"
       ]
@@ -231,8 +237,8 @@
     {
       "type": "bitmap",
       "file": "metro_font:font/elevator/down_8_7.png",
-      "height": 11,
-      "ascent": 10,
+      "height": 10,
+      "ascent": 9,
       "chars": [
         "\ue027"
       ]
@@ -240,8 +246,8 @@
     {
       "type": "bitmap",
       "file": "metro_font:font/elevator/down_9_8.png",
-      "height": 11,
-      "ascent": 10,
+      "height": 10,
+      "ascent": 9,
       "chars": [
         "\ue028"
       ]
@@ -249,8 +255,8 @@
     {
       "type": "bitmap",
       "file": "metro_font:font/elevator/down_0_9.png",
-      "height": 11,
-      "ascent": 10,
+      "height": 10,
+      "ascent": 9,
       "chars": [
         "\ue029"
       ]
@@ -258,8 +264,8 @@
     {
       "type": "bitmap",
       "file": "metro_font:font/elevator/down_10_9.png",
-      "height": 11,
-      "ascent": 10,
+      "height": 10,
+      "ascent": 9,
       "chars": [
         "\ue02a"
       ]
