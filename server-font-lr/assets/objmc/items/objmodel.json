@@ -1,0 +1,13 @@
+{
+    "model": {
+        "type": "select",
+        "property": "custom_model_data",
+        "fallback": {
+            "type": "model",
+            "model": "minecraft:item/paper"
+        },
+        "cases": [
+            {"when": "ev_floor", "model": {"type": "model", "model": "objmc:item/ev_floor"}}
+        ]
+    }
+}

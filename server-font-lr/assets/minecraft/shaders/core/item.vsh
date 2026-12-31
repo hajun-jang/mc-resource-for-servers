@@ -3,6 +3,7 @@
 
 #include <minecraft:light.glsl>
 #include <minecraft:fog.glsl>
+#include <minecraft:globals.glsl>
 #include <minecraft:dynamictransforms.glsl>
 #include <minecraft:projection.glsl>
 #include <minecraft:sample_lightmap.glsl>
@@ -17,6 +18,7 @@ layout(location = 5) in vec2 UV3;
 #endif
 layout(location = 6) in vec3 Normal;
 
+uniform sampler2D Sampler0;
 #ifndef OIT_ALPHA_ONLY
 uniform sampler2D Sampler1;
 uniform sampler2D Sampler2;
@@ -35,27 +37,53 @@ layout(location = 5) out vec2 texCoord0;
 layout(location = 6) out vec2 texCoordGlint;
 #endif
 
+layout(location = 7) out vec3 texCoord2AndTrans;
 layout(location = 8) out vec4 texProj0;
+layout(location = 9) out vec3 objPos;
+layout(location = 10) flat out ivec3 objmcFlags;
+#ifndef OIT_ALPHA_ONLY
+layout(location = 11) out vec4 objmcTint;
+#endif
+
+#include <minecraft:objmc_tools.glsl>
 
 void main() {
-    gl_Position = ProjMat * ModelViewMat * vec4(Position, 1.0);
+    vec3 objmcPos = Position;
+    vec2 objmcTexCoord0 = UV0;
+    vec2 objmcTexCoord2 = UV0;
+    float objmcTransition = 0.0;
+    int objmcIsCustom = 0;
+    int objmcIsGUI = 0;
+    int objmcNoShadow = 0;
+    vec4 objmcColorTint = vec4(1.0);
+
+    #define OBJMC_ENTITY
+    #include <minecraft:objmc_main.glsl>
+    #undef OBJMC_ENTITY
+
+    gl_Position = ProjMat * ModelViewMat * vec4(objmcPos, 1.0);
 
     #ifndef OIT_ALPHA_ONLY
-    sphericalVertexDistance = fog_spherical_distance(Position);
-    cylindricalVertexDistance = fog_cylindrical_distance(Position);
+    sphericalVertexDistance = fog_spherical_distance(objmcPos);
+    cylindricalVertexDistance = fog_cylindrical_distance(objmcPos);
     #endif
     vertexColor = minecraft_mix_light(Light0_Direction, Light1_Direction, Normal, Color);
     #ifndef OIT_ALPHA_ONLY
     lightMapColor = sample_lightmap(Sampler2, UV2);
     overlayColor = texelFetch(Sampler1, UV1, 0);
+    objmcTint = objmcColorTint;
     #endif
 
-    texCoord0 = UV0;
+    texCoord0 = objmcTexCoord0;
+    texCoord2AndTrans = vec3(objmcTexCoord2, objmcTransition);
+    objPos = objmcPos;
+    objmcFlags = ivec3(objmcIsCustom, objmcIsGUI, objmcNoShadow);
+
     #ifdef GLINT
     #ifdef GLINT_SPECIAL
     texCoordGlint = (TextureMat * vec4(UV3, 0.0, 1.0)).xy;
     #else
-    texCoordGlint = (TextureMat * vec4(UV0, 0.0, 1.0)).xy;
+    texCoordGlint = (TextureMat * vec4(objmcTexCoord0, 0.0, 1.0)).xy;
     #endif
     #endif
 

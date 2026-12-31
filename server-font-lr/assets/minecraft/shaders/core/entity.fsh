@@ -1,11 +1,15 @@
 #version 330
 #extension GL_ARB_separate_shader_objects : require
 
+#if defined(PER_FACE_LIGHTING) || !defined(NO_CARDINAL_LIGHTING)
+#include <minecraft:light.glsl>
+#endif
 #include <minecraft:globals.glsl>
 #include <minecraft:fog.glsl>
 #include <minecraft:dynamictransforms.glsl>
 #include <minecraft:matrix.glsl>
 #include <minecraft:oit.glsl>
+#include <minecraft:objmc_light.glsl>
 
 uniform sampler2D Sampler0;
 
@@ -40,6 +44,12 @@ layout(location = 7) in vec2 texCoordGlint;
 #endif
 
 layout(location = 8) in vec4 texProj0;
+layout(location = 9) in vec3 texCoord2AndTrans;
+layout(location = 10) in vec3 objPos;
+layout(location = 11) flat in ivec3 objmcFlags;
+#ifndef OIT_ALPHA_ONLY
+layout(location = 12) in vec4 objmcTint;
+#endif
 
 #ifndef OIT_ALPHA_ONLY
 layout(location = 0) out vec4 fragColor;
@@ -86,15 +96,15 @@ mat4 end_portal_layer(float layer) {
 }
 
 vec3 getPortalTexture(vec2 uv) {
-    vec2 puv1 = floor(uv * (ScreenSize / 8.0)); 
+    vec2 puv1 = floor(uv * (ScreenSize / 8.0));
     float h1 = fract(sin(dot(puv1, vec2(12.9898, 78.233))) * 43758.5453);
     float val1 = pow(h1, 110.0) * 2.0;
 
-    vec2 puv2 = floor(uv * (ScreenSize / 14.0)); 
+    vec2 puv2 = floor(uv * (ScreenSize / 14.0));
     float h2 = fract(sin(dot(puv2, vec2(39.346, 11.135))) * 43758.5453);
     float val2 = pow(h2, 200.0) * 3.0;
 
-    vec2 puv3 = floor(uv * (ScreenSize / 20.0)); 
+    vec2 puv3 = floor(uv * (ScreenSize / 20.0));
     float h3 = fract(sin(dot(puv3, vec2(73.156, 52.235))) * 43758.5453);
     float val3 = pow(h3, 450.0) * 4.0;
 
@@ -102,13 +112,13 @@ vec3 getPortalTexture(vec2 uv) {
 }
 
 #ifndef OIT_ALPHA_ONLY
-vec4 calculateFinalColor(vec4 color, bool isCosmic) {
+vec4 calculateFinalColor(vec4 color, bool isCosmic, bool skipLight) {
     #ifndef NO_OVERLAY
     color.rgb = mix(overlayColor.rgb, color.rgb, overlayColor.a);
     #endif
 
     #ifndef EMISSIVE
-    if (!isCosmic) {
+    if (!isCosmic && !skipLight) {
         color *= lightMapColor;
     }
     #endif
@@ -131,7 +141,9 @@ vec4 calculateFinalColor(vec4 color, bool isCosmic) {
 #endif
 
 void main() {
-    vec4 texColor = texture(Sampler0, texCoord0);
+    vec4 texColor = (objmcFlags.x == 1)
+        ? objmc_sample_custom(Sampler0, texCoord0, texCoord2AndTrans.xy, texCoord2AndTrans.z)
+        : texture(Sampler0, texCoord0);
     vec4 color = texColor;
 
     #ifdef OIT_ADDITIVE
@@ -162,7 +174,7 @@ void main() {
     ivec3 finalRGB = ivec3(round((color * faceVertexColor * ColorModulator).rgb * 255.0));
 
     bool matchPixel = abs(pixelRGB.r - 123) <= 3 && abs(pixelRGB.g - 45) <= 3 && abs(pixelRGB.b - 67) <= 3;
-    bool matchFinal = abs(finalRGB.r - 123) <= 3 && abs(finalRGB.g - 45) <= 3 && abs(finalRGB.b - 67) <= 3;
+    bool matchFinal = (objmcFlags.x == 0) && abs(finalRGB.r - 123) <= 3 && abs(finalRGB.g - 45) <= 3 && abs(finalRGB.b - 67) <= 3;
     bool isCosmic = matchPixel || matchFinal;
 
     if (isCosmic) {
@@ -173,6 +185,22 @@ void main() {
             cosmicColor += getPortalTexture(uv) * COLORS[i + 1];
         }
         color = vec4(cosmicColor, 1.0);
+    } else if (objmcFlags.x == 1) {
+        #ifndef OIT_ALPHA_ONLY
+        if (objmcFlags.z == 0) {
+            #if defined(PER_FACE_LIGHTING) || !defined(NO_CARDINAL_LIGHTING)
+            vec3 normal = objmc_face_normal(objPos);
+            if (objmcFlags.y == 1) normal.y *= -1.0;
+            color *= minecraft_mix_light(Light0_Direction, Light1_Direction, normal, objmcTint) * ColorModulator;
+            #else
+            color *= objmcTint * ColorModulator;
+            #endif
+        } else {
+            color *= objmcTint * ColorModulator;
+        }
+        #else
+        color *= ColorModulator;
+        #endif
     } else {
         color *= faceVertexColor * ColorModulator;
     }
@@ -184,6 +212,7 @@ void main() {
     #ifdef OIT_ALPHA_ONLY
     executeAlphaOnlyPhase(gl_FragCoord.z, color.a);
     #else
-    fragColor = calculateFinalColor(color, isCosmic);
+    bool skipLight = (objmcFlags.x == 1 && objmcFlags.z == 1);
+    fragColor = calculateFinalColor(color, isCosmic, skipLight);
     #endif
 }
