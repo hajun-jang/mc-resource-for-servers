@@ -174,10 +174,32 @@
                 #ifdef OBJMC_ENTITY
                 posoffset *= scale;
                 if (objmcIsGUI == 1) {
-                    posoffset *= 24.0;
-                    posoffset.y += 4.0;
-                    posoffset.zy *= -1.0;
-                    posoffset = objmc_rotate(rotation + vec3(0.0, 1.0, 0.0)) * posoffset;
+                    // Minecraft 26.3 GuiItemAtlas renders each slot at slotTextureSize = 16 * guiScale
+                    // with poseStack.scale(S, -S, S) and orthoInvertY=true (+X right, -Y up, +Z near).
+                    // Models with display.gui.translation = [0, 8, 16] place Position at slot center
+                    // with Position.z == slotTextureSize; otherwise fall back to Auto guiScale from ScreenSize.
+                    float guiSlot;
+                    if (abs(objmcPos.z) > 1.0) {
+                        guiSlot = abs(objmcPos.z);
+                        objmcPos.z = 0.0;
+                    } else {
+                        float autoGuiScale = max(1.0, floor(min(ScreenSize.x / 320.0, ScreenSize.y / 240.0)));
+                        guiSlot = 16.0 * autoGuiScale;
+                        objmcPos.y -= guiSlot * 0.5;
+                    }
+
+                    // Header pixel (6,0) b/a store auto-fit scale & vertical center (255 = legacy fallback)
+                    float guiFit = (t[6].b > 0 && t[6].b < 255) ? (float(t[6].b) / 64.0) : 0.75;
+                    if (t[6].a > 0 && t[6].a < 255) {
+                        float cyNorm = float(t[6].a) / 100.0 - 1.0;
+                        float yCenter = cyNorm * (0.88 / max(guiFit, 0.001));
+                        posoffset.y -= yCenter;
+                    }
+
+                    posoffset = objmc_rotate(rotation + vec3(0.15, 0.30, 0.0)) * posoffset;
+                    posoffset *= guiSlot * guiFit;
+                    // Flip Y only (matches GuiItemAtlas scale(S, -S, S) + invertY ortho: +Y up, +Z front, CCW winding)
+                    posoffset.y *= -1.0;
                 } else if (isHand == 1) {
                     posoffset.zx *= -1.0;
                     posoffset = (vec4(posoffset, 0.0) * ModelViewMat).xyz;
