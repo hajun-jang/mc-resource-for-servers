@@ -7,7 +7,7 @@
             "model": "minecraft:item/paper"
         },
         "cases": [
-            {"when": "ev_floor", "model": {"type": "model", "model": "objmc:item/ev_floor"}}
+            {"when": "ev_floor", "model": {"type": "model", "model": "objmc:item/ev_floor", "tints": [{"type": "minecraft:custom_model_data", "index": 0, "default": 16777215}]}}
         ]
     }
 }

@@ -84,6 +84,14 @@
                     // Animation frames 0..8388607; >= 8388608 pauses on specified frame
                     tcolor = (colByte.r * 65536) % 32768 + colByte.g * 256 + colByte.b;
                     autoplay = (Color.r <= 0.5);
+                } else if (colorbehavior == 292) {
+                    // 24-bit dynamic scale mode ("scale scale scale"):
+                    // custom_model_data.colors:[N] -> scale = N / 100.0 (100=1.0x, 250=2.5x, 50=0.5x)
+                    // default white (16777215) or 0 -> 1.0x
+                    int rawScale = colByte.r * 65536 + colByte.g * 256 + colByte.b;
+                    if (rawScale > 0 && rawScale < 16777215) {
+                        scale = float(rawScale) / 100.0;
+                    }
                 } else {
                     vec3 accuracy = vec3(255.0 / 256.0);
                     vec2 tscale = vec2(0.0, 255.0 / 256.0);
@@ -172,7 +180,6 @@
                 vec2 modelUv = objmc_getuv(topleft, size.x, height + vph, index.y);
 
                 #ifdef OBJMC_ENTITY
-                posoffset *= scale;
                 if (objmcIsGUI == 1) {
                     // Minecraft 26.3 GuiItemAtlas renders each slot at slotTextureSize = 16 * guiScale
                     // with poseStack.scale(S, -S, S) and orthoInvertY=true (+X right, -Y up, +Z near).
@@ -201,9 +208,11 @@
                     // Flip Y only (matches GuiItemAtlas scale(S, -S, S) + invertY ortho: +Y up, +Z front, CCW winding)
                     posoffset.y *= -1.0;
                 } else if (isHand == 1) {
+                    posoffset *= scale;
                     posoffset.zx *= -1.0;
                     posoffset = (vec4(posoffset, 0.0) * ModelViewMat).xyz;
                 } else {
+                    posoffset *= scale;
                     if (any(greaterThan(autorotate, vec2(0.0)))) {
                         // Normal-estimated rotation (pure GLSL 330, Vulkan & OpenGL safe)
                         float horiz = length(Normal.xz);
