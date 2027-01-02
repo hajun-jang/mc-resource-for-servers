@@ -1,0 +1,218 @@
+{
+  "about_loop": {
+    "sounds": [
+      "metro_font:about_loop"
+    ],
+    "subtitle": "metro.about_loop"
+  },
+  "arrive_c02": {
+    "sounds": [
+      "metro_font:arrive_c02"
+    ],
+    "subtitle": "metro.arrive_c02"
+  },
+  "arrive_c03": {
+    "sounds": [
+      "metro_font:arrive_c03"
+    ],
+    "subtitle": "metro.arrive_c03"
+  },
+  "arrive_c04": {
+    "sounds": [
+      "metro_font:arrive_c04"
+    ],
+    "subtitle": "metro.arrive_c04"
+  },
+  "arrive_c05": {
+    "sounds": [
+      "metro_font:arrive_c05"
+    ],
+    "subtitle": "metro.arrive_c05"
+  },
+  "arrive_c06": {
+    "sounds": [
+      "metro_font:arrive_c06"
+    ],
+    "subtitle": "metro.arrive_c06"
+  },
+  "arrive_c07": {
+    "sounds": [
+      "metro_font:arrive_c07"
+    ],
+    "subtitle": "metro.arrive_c07"
+  },
+  "arrive_c09": {
+    "sounds": [
+      "metro_font:arrive_c09"
+    ],
+    "subtitle": "metro.arrive_c09"
+  },
+  "arrive_m01": {
+    "sounds": [
+      "metro_font:arrive_m01"
+    ],
+    "subtitle": "metro.arrive_m01"
+  },
+  "arrive_m02": {
+    "sounds": [
+      "metro_font:arrive_m02"
+    ],
+    "subtitle": "metro.arrive_m02"
+  },
+  "arrive_m04": {
+    "sounds": [
+      "metro_font:arrive_m04"
+    ],
+    "subtitle": "metro.arrive_m04"
+  },
+  "arrive_m05": {
+    "sounds": [
+      "metro_font:arrive_m05"
+    ],
+    "subtitle": "metro.arrive_m05"
+  },
+  "bound_c_down": {
+    "sounds": [
+      "metro_font:bound_c_down"
+    ],
+    "subtitle": "metro.bound_c_down"
+  },
+  "bound_c_up": {
+    "sounds": [
+      "metro_font:bound_c_up"
+    ],
+    "subtitle": "metro.bound_c_up"
+  },
+  "bound_m_down": {
+    "sounds": [
+      "metro_font:bound_m_down"
+    ],
+    "subtitle": "metro.bound_m_down"
+  },
+  "bound_m_up": {
+    "sounds": [
+      "metro_font:bound_m_up"
+    ],
+    "subtitle": "metro.bound_m_up"
+  },
+  "for_c02": {
+    "sounds": [
+      "metro_font:for_c02"
+    ],
+    "subtitle": "metro.for_c02"
+  },
+  "for_c05": {
+    "sounds": [
+      "metro_font:for_c05"
+    ],
+    "subtitle": "metro.for_c05"
+  },
+  "for_c09": {
+    "sounds": [
+      "metro_font:for_c09"
+    ],
+    "subtitle": "metro.for_c09"
+  },
+  "for_m01": {
+    "sounds": [
+      "metro_font:for_m01"
+    ],
+    "subtitle": "metro.for_m01"
+  },
+  "for_m04": {
+    "sounds": [
+      "metro_font:for_m04"
+    ],
+    "subtitle": "metro.for_m04"
+  },
+  "for_m05": {
+    "sounds": [
+      "metro_font:for_m05"
+    ],
+    "subtitle": "metro.for_m05"
+  },
+  "for_return": {
+    "sounds": [
+      "metro_font:for_return"
+    ],
+    "subtitle": "metro.for_return"
+  },
+  "for_terminate": {
+    "sounds": [
+      "metro_font:for_terminate"
+    ],
+    "subtitle": "metro.for_terminate"
+  },
+  "for_trial": {
+    "sounds": [
+      "metro_font:for_trial"
+    ],
+    "subtitle": "metro.for_trial"
+  },
+  "rb_from_non_stations": {
+    "sounds": [
+      "metro_font:rb_from_non_stations"
+    ],
+    "subtitle": "metro.rb_from_non_stations"
+  },
+  "track_1": {
+    "sounds": [
+      "metro_font:track_1"
+    ],
+    "subtitle": "metro.track_1"
+  },
+  "track_2": {
+    "sounds": [
+      "metro_font:track_2"
+    ],
+    "subtitle": "metro.track_2"
+  },
+  "track_3": {
+    "sounds": [
+      "metro_font:track_3"
+    ],
+    "subtitle": "metro.track_3"
+  },
+  "track_4": {
+    "sounds": [
+      "metro_font:track_4"
+    ],
+    "subtitle": "metro.track_4"
+  },
+  "unused_arrive_c05": {
+    "sounds": [
+      "metro_font:unused_arrive_c05"
+    ],
+    "subtitle": "metro.unused_arrive_c05"
+  },
+  "unused_arrive_c06": {
+    "sounds": [
+      "metro_font:unused_arrive_c06"
+    ],
+    "subtitle": "metro.unused_arrive_c06"
+  },
+  "unused_arrive_m04": {
+    "sounds": [
+      "metro_font:unused_arrive_m04"
+    ],
+    "subtitle": "metro.unused_arrive_m04"
+  },
+  "unused_bound_c_up": {
+    "sounds": [
+      "metro_font:unused_bound_c_up"
+    ],
+    "subtitle": "metro.unused_bound_c_up"
+  },
+  "unused_bound_m_down": {
+    "sounds": [
+      "metro_font:unused_bound_m_down"
+    ],
+    "subtitle": "metro.unused_bound_m_down"
+  },
+  "wait_behind": {
+    "sounds": [
+      "metro_font:wait_behind"
+    ],
+    "subtitle": "metro.wait_behind"
+  }
+}

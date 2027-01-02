@@ -1,0 +1,1018 @@
+{
+    "providers": [
+        {
+            "type": "space",
+            "advances": {
+                "": -1
+            }
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/000.png",
+            "ascent": 7,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/001.png",
+            "ascent": 7,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/002.png",
+            "ascent": 7,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/003.png",
+            "ascent": 7,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/004.png",
+            "ascent": 7,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/005.png",
+            "ascent": 7,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/006.png",
+            "ascent": 7,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/007.png",
+            "ascent": 7,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/008.png",
+            "ascent": 7,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/009.png",
+            "ascent": 7,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/010.png",
+            "ascent": 7,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/011.png",
+            "ascent": 7,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/012.png",
+            "ascent": 7,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/013.png",
+            "ascent": 7,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/014.png",
+            "ascent": 1,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/015.png",
+            "ascent": 1,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/016.png",
+            "ascent": 1,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/017.png",
+            "ascent": 1,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/018.png",
+            "ascent": 1,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/019.png",
+            "ascent": 1,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/020.png",
+            "ascent": 1,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/021.png",
+            "ascent": 1,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/022.png",
+            "ascent": 1,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/023.png",
+            "ascent": 1,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/024.png",
+            "ascent": 1,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/025.png",
+            "ascent": 1,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/026.png",
+            "ascent": 1,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/027.png",
+            "ascent": 1,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/028.png",
+            "ascent": 5,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/029.png",
+            "ascent": 5,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/030.png",
+            "ascent": 5,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/031.png",
+            "ascent": 5,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/032.png",
+            "ascent": 5,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/033.png",
+            "ascent": 5,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/034.png",
+            "ascent": 5,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/035.png",
+            "ascent": 5,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/036.png",
+            "ascent": 5,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/037.png",
+            "ascent": 5,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/038.png",
+            "ascent": 5,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/039.png",
+            "ascent": 5,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/040.png",
+            "ascent": 5,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/041.png",
+            "ascent": 5,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/042.png",
+            "ascent": -1,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/043.png",
+            "ascent": -1,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/044.png",
+            "ascent": -1,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/045.png",
+            "ascent": -1,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/046.png",
+            "ascent": -1,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/047.png",
+            "ascent": -1,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/048.png",
+            "ascent": -1,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/049.png",
+            "ascent": -1,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/050.png",
+            "ascent": -1,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/051.png",
+            "ascent": -1,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/052.png",
+            "ascent": -1,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/053.png",
+            "ascent": -1,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/054.png",
+            "ascent": -1,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/055.png",
+            "ascent": -1,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/056.png",
+            "ascent": 3,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/057.png",
+            "ascent": 3,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/058.png",
+            "ascent": 3,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/059.png",
+            "ascent": 3,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/060.png",
+            "ascent": 3,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/061.png",
+            "ascent": 3,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/062.png",
+            "ascent": 3,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/063.png",
+            "ascent": 3,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/064.png",
+            "ascent": 3,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/065.png",
+            "ascent": 3,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/066.png",
+            "ascent": 3,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/067.png",
+            "ascent": 3,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/068.png",
+            "ascent": 3,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/069.png",
+            "ascent": 3,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/070.png",
+            "ascent": 7,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/071.png",
+            "ascent": 7,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/072.png",
+            "ascent": 7,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/073.png",
+            "ascent": 7,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/074.png",
+            "ascent": 7,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/075.png",
+            "ascent": 7,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/076.png",
+            "ascent": 7,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/077.png",
+            "ascent": 7,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/078.png",
+            "ascent": 7,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/079.png",
+            "ascent": 7,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/080.png",
+            "ascent": 7,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/081.png",
+            "ascent": 7,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/082.png",
+            "ascent": 7,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/083.png",
+            "ascent": 7,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/084.png",
+            "ascent": 1,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/085.png",
+            "ascent": 1,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/086.png",
+            "ascent": 1,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/087.png",
+            "ascent": 1,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/088.png",
+            "ascent": 1,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/089.png",
+            "ascent": 1,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/090.png",
+            "ascent": 1,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/091.png",
+            "ascent": 1,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/092.png",
+            "ascent": 1,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/093.png",
+            "ascent": 1,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/094.png",
+            "ascent": 1,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/095.png",
+            "ascent": 1,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/096.png",
+            "ascent": 1,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/097.png",
+            "ascent": 1,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/098.png",
+            "ascent": 5,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/099.png",
+            "ascent": 5,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/100.png",
+            "ascent": 5,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/101.png",
+            "ascent": 5,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/102.png",
+            "ascent": 5,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/103.png",
+            "ascent": 5,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/104.png",
+            "ascent": 5,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/105.png",
+            "ascent": 5,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/106.png",
+            "ascent": 5,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/107.png",
+            "ascent": 5,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/108.png",
+            "ascent": 5,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/109.png",
+            "ascent": 5,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/110.png",
+            "ascent": 5,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "ani_font:animation/cornfield_steve/111.png",
+            "ascent": 5,
+            "height": 16,
+            "chars": [
+                ""
+            ]
+        }
+    ]
+}

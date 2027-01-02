@@ -1,0 +1,62 @@
+#version 330
+#extension GL_ARB_separate_shader_objects : require
+
+#include <minecraft:fog.glsl>
+#include <minecraft:dynamictransforms.glsl>
+#include <minecraft:oit.glsl>
+#include <minecraft:objmc_light.glsl>
+
+uniform sampler2D Sampler0;
+
+layout(location = 0) in float sphericalVertexDistance;
+layout(location = 1) in float cylindricalVertexDistance;
+layout(location = 2) in vec4 vertexColor;
+layout(location = 3) in vec2 texCoord0;
+layout(location = 4) in vec3 texCoord2AndTrans;
+layout(location = 5) in vec3 objPos;
+layout(location = 6) flat in ivec3 objmcFlags;
+#ifndef OIT_ALPHA_ONLY
+layout(location = 7) in vec4 lightMapColor;
+#endif
+
+#ifndef OIT_ALPHA_ONLY
+layout(location = 0) out vec4 fragColor;
+#endif
+
+vec4 calculateFinalColor(vec4 color) {
+    color = apply_fog(color, sphericalVertexDistance, cylindricalVertexDistance, FogEnvironmentalStart, FogEnvironmentalEnd, FogRenderDistanceStart, FogRenderDistanceEnd, FogColor);
+
+    #ifdef OIT_ACCUMULATE
+    color = sampleColorForAccumulation(color);
+    #endif
+
+    return color;
+}
+
+void main() {
+    vec4 color;
+    if (objmcFlags.x == 1) {
+        color = objmc_sample_custom(Sampler0, texCoord0, texCoord2AndTrans.xy, texCoord2AndTrans.z) * ColorModulator;
+        #ifndef OIT_ALPHA_ONLY
+        if (objmcFlags.z == 0) {
+            vec3 normal = objmc_face_normal(objPos);
+            color.rgb *= objmc_block_brightness(normal);
+            color *= lightMapColor;
+        }
+        #endif
+    } else {
+        color = texture(Sampler0, texCoord0) * vertexColor * ColorModulator;
+    }
+
+    #ifdef ALPHA_CUTOUT
+    if (color.a < ALPHA_CUTOUT) {
+        discard;
+    }
+    #endif
+
+    #ifdef OIT_ALPHA_ONLY
+    executeAlphaOnlyPhase(gl_FragCoord.z, color.a);
+    #else
+    fragColor = calculateFinalColor(color);
+    #endif
+}
