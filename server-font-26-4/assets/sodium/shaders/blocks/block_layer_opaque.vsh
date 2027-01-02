@@ -7,12 +7,8 @@
 
 layout(location = 0) out vec4 v_Color;
 layout(location = 1) out vec2 v_TexCoord;
-
-#ifdef USE_FOG
 layout(location = 2) out vec2 v_FragDistance;
-layout(location = 3) out float fadeFactor;
-#endif
-
+layout(location = 3) out float v_fadeFactor;
 layout(location = 4) out vec3 v_TexCoord2AndTrans;
 layout(location = 5) out vec3 v_ObjPos;
 layout(location = 6) flat out ivec3 v_ObjmcFlags;
@@ -58,7 +54,7 @@ void main() {
 
     // Transform the chunk-local vertex position into world model space
     vec3 translation = u_RegionOffset + _get_draw_translation(_draw_id);
-    vec3 position = _vert_position + translation;
+    vec3 position = (_vert_position + translation) - u_CameraOffset;
 
     vec2 baseUv = (_vert_tex_diffuse_coord_bias * u_TexCoordShrink) + _vert_tex_diffuse_coord;
     vec2 outUv0 = baseUv;
@@ -67,7 +63,7 @@ void main() {
     int isCustom = 0;
     int noshadow = 0;
 
-    // objmc decoding for Sodium 0.9.2+mc26.4
+    // objmc decoding for Sodium (MC 26.4)
     {
         int corner = gl_VertexIndex % 4;
         ivec2 atlasSize = textureSize(u_BlockTex, 0);
@@ -106,7 +102,6 @@ void main() {
                     outUv0 = vec2(0.0);
                     outUv2 = vec2(0.0);
                 } else {
-                    // u_CurrentTime is in milliseconds -> 0.02 ticks/ms (20 TPS), wrapped to 24000 ticks
                     float time = autoplay ? float(uint(u_CurrentTime) % 1200000u) * 0.02 : 0.0;
                     int frame = int(time * float(nframes) / duration) % nframes;
 
@@ -164,15 +159,12 @@ void main() {
         }
     }
 
-#ifdef USE_FOG
     v_FragDistance = getFragDistance(position);
 
     int chunkId = int(_draw_id);
     int chunkFade = texelFetch(u_SectionTimeInfo, int((u_RegionID * 256u) + uint(chunkId))).r;
-    int fadeTime = u_CurrentTime - chunkFade;
-    float fade = clamp(float(fadeTime) * u_FadePeriodInv, 0.0, 1.0);
-    fadeFactor = (chunkFade < 0) ? 1.0 : fade;
-#endif
+    float fade = clamp(float(u_CurrentTime - chunkFade) * u_FadePeriodInv, 0.0, 1.0);
+    v_fadeFactor = (chunkFade < 0) ? 1.0 : fade;
 
     // Transform the vertex position into model-view-projection space
     gl_Position = u_ProjectionMatrix * u_ModelViewMatrix * vec4(position, 1.0);
